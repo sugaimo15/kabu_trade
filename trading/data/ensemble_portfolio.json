@@ -1,7 +1,7 @@
 {
   "strategy_name": "ensemble",
   "initial_capital": 10000,
-  "cash": 1245.9999237060547,
+  "cash": 4364.999923706055,
   "created_at": "2026-05-29",
   "positions": {
     "6758": {
@@ -9,13 +9,6 @@
       "name": "ソニーグループ",
       "shares": 1,
       "entry_price": 3958.0,
-      "entry_date": "2026-10-30"
-    },
-    "9984": {
-      "ticker": "9984",
-      "name": "ソフトバンクグループ",
-      "shares": 1,
-      "entry_price": 4481.0,
       "entry_date": "2026-10-30"
     }
   },
@@ -1361,6 +1354,17 @@
       "amount": 4481.0,
       "pnl": 0.0,
       "pnl_pct": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "9984",
+      "name": "ソフトバンクグループ",
+      "action": "SELL",
+      "shares": 1,
+      "price": 3119.0,
+      "amount": 3119.0,
+      "pnl": -1362.0,
+      "pnl_pct": -30.4
     }
   ]
 }
