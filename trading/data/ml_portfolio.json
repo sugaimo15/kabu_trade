@@ -1,17 +1,9 @@
 {
   "strategy_name": "ml",
   "initial_capital": 10000,
-  "cash": 6619.499923706055,
+  "cash": 8585.999923706055,
   "created_at": "2026-05-29",
-  "positions": {
-    "6902": {
-      "ticker": "6902",
-      "name": "デンソー",
-      "shares": 1,
-      "entry_price": 1961.5,
-      "entry_date": "2026-12-09"
-    }
-  },
+  "positions": {},
   "trades": [
     {
       "date": "2026-05-29",
@@ -1409,6 +1401,17 @@
       "amount": 3286.0,
       "pnl": -123.0,
       "pnl_pct": -3.61
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "6902",
+      "name": "デンソー",
+      "action": "SELL",
+      "shares": 1,
+      "price": 1966.5,
+      "amount": 1966.5,
+      "pnl": 5.0,
+      "pnl_pct": 0.25
     }
   ]
 }
